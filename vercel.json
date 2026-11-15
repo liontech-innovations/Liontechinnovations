@@ -31,6 +31,10 @@
       "destination": "/research/payment-fulfilment-eight-test-checklist/index.html"
     },
     {
+      "source": "/research/10-minute-website-leak-check",
+      "destination": "/research/10-minute-website-leak-check/index.html"
+    },
+    {
       "source": "/tenders",
       "destination": "/tenders/index.html"
     },

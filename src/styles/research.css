@@ -31,3 +31,12 @@
 .marketing-site .lt-research-next{margin-top:40px;padding-top:28px;border-top:1px solid #40566a}
 .marketing-site .lt-route-section .lt-research-next h2{margin-top:32px;font-size:1.3rem}
 @media(max-width:700px){.marketing-site .lt-research-cards{grid-template-columns:1fr;gap:20px}.marketing-site .lt-research-card{padding:24px}.marketing-site .lt-research-article{font-size:1rem}.marketing-site .lt-research-note,.marketing-site .lt-research-contents,.marketing-site .lt-research-evidence{padding:18px}.marketing-site .lt-research-intro{font-size:1.08rem}.marketing-site .lt-research-article .lt-button{max-width:100%;white-space:normal;text-align:center}}
+
+/* Free, printable lead-check resource - consistent with existing LionTech styles. */
+.marketing-site .lt-research-download{margin:30px 0 42px;padding:30px;border-radius:18px;background:linear-gradient(140deg,#183654,#091e33 76%);border:1px solid #d3ae58;box-shadow:0 16px 50px rgba(0,0,0,.18)}
+.marketing-site .lt-research-download-kicker{font-size:.83rem;letter-spacing:.14em;color:#eac568;font-weight:800;margin-bottom:8px}
+.marketing-site .lt-route-section .lt-research-download h2{margin:0 0 10px;font-size:1.65rem}
+.marketing-site .lt-research-download p{margin:0 0 16px}
+.marketing-site .lt-research-download .lt-button{display:inline-flex;max-width:100%;white-space:normal;text-align:center;justify-content:center}
+.marketing-site .lt-research-download .lt-research-download-small{font-size:.83rem;opacity:.8;margin:13px 0 0}
+@media(max-width:700px){.marketing-site .lt-research-download{padding:22px}}

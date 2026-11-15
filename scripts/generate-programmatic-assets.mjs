@@ -38,8 +38,8 @@ const vite = await createServer({
 });
 
 try {
-  const { researchRoutes, researchPublishedAt } = await vite.ssrLoadModule('/src/content/research.ts');
-  for (const route of researchRoutes) routeLastModified[route] = researchPublishedAt;
+  const { researchRoutes, researchArticles, researchPublishedAt } = await vite.ssrLoadModule('/src/content/research.ts');
+  for (const route of researchRoutes) routeLastModified[route] = route === '/research' ? researchPublishedAt : researchArticles.find(article => article.path === route).reviewedAt;
   coreSitemapLastModified = [coreSitemapLastModified, researchPublishedAt].sort().at(-1);
   const industryModule = await vite.ssrLoadModule('/src/content/industries/index.ts');
   const { zimbabweIndustryRoutes, zimbabweIndustryUpdatedAt } = await vite.ssrLoadModule('/src/content/zimbabweIndustries.ts');

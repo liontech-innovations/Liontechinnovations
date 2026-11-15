@@ -15,7 +15,7 @@ export function ResearchPage() {
         <p className="lt-kicker">{article.category}</p>
         <h2><RouteLink href={article.path}>{article.title}</RouteLink></h2>
         <p>{article.description}</p>
-        <p className="lt-research-meta"><time dateTime={article.publishedAt}>12 November 2026</time> · {article.readingMinutes} min read</p>
+        <p className="lt-research-meta"><time dateTime={article.publishedAt}>{new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(article.publishedAt + 'T12:00:00Z'))}</time> · {article.readingMinutes} min read</p>
         <RouteLink href={article.path} className="lt-research-read">Read the research <ArrowRight size={16} aria-hidden="true" /></RouteLink>
       </article>)}</div>
       <div className="lt-research-standards"><h2>Our evidence standard</h2><p>We separate observed results from assumptions, link to original sources and explain the limits of each test. Our own publications and company profiles are not independent endorsements. We do not promise search rankings or AI recommendations.</p><RouteLink href="/methodology">Read our methodology</RouteLink></div>

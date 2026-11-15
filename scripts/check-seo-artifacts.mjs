@@ -13,8 +13,8 @@ const vite = await createServer({ root: projectRoot, configFile: false, logLevel
 let tenderLastModified;
 let researchLastModified;
 try {
-  const { researchRoutes, researchPublishedAt } = await vite.ssrLoadModule('/src/content/research.ts');
-  researchLastModified = new Map(researchRoutes.map(path => [new URL(path, siteUrl).toString(), researchPublishedAt]));
+  const { researchRoutes, researchArticles, researchPublishedAt } = await vite.ssrLoadModule('/src/content/research.ts');
+  researchLastModified = new Map(researchRoutes.map(path => [new URL(path, siteUrl).toString(), path === '/research' ? researchPublishedAt : researchArticles.find(article => article.path === path).reviewedAt]));
   const { publishedTenderRoutes, tenderPages, tenderHubReview } = await vite.ssrLoadModule('/src/content/tenders/index.ts');
   tenderLastModified = new Map(publishedTenderRoutes.map(path => [new URL(path, siteUrl).toString(), path === '/tenders' ? tenderHubReview.updatedAt : tenderPages.find(page => page.path === path).updatedAt]));
 } finally { await vite.close(); }

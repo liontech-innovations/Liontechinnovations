@@ -3,7 +3,9 @@ import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const base = 'https://liontechinnovations.co.uk';
-const articles = JSON.parse(await readFile('docs/visibility/2026-11-12/articles/articles.json', 'utf8'));
+const historical = JSON.parse(await readFile('docs/visibility/2026-11-12/articles/articles.json', 'utf8'));
+const freshGuide = JSON.parse(await readFile('docs/ten-minute-website-leak-article.json', 'utf8'));
+const articles = [...historical, freshGuide];
 const routes = ['/research', ...articles.map(article => article.path)];
 const config = JSON.parse(await readFile('vercel.json', 'utf8'));
 const sitemap = await readFile('dist/sitemap-core.xml', 'utf8');
@@ -12,7 +14,8 @@ for (const path of routes) {
   assert.equal((html.match(/<h1\b/g) ?? []).length, 1, `${path}: one h1`);
   assert.ok(html.includes(`rel="canonical" href="${base}${path}"`), `${path}: canonical`);
   assert.ok(html.includes('content="index,follow"'), `${path}: indexable`);
-  assert.ok(sitemap.includes(`<loc>${base}${path}</loc><lastmod>2026-11-12</lastmod>`), `${path}: sitemap date`);
+  const modified = path === '/research' ? '2026-11-15' : (articles.find(item => item.path === path)?.reviewedAt ?? '2026-11-12');
+  assert.ok(sitemap.includes('<loc>' + base + path + '</loc><lastmod>' + modified + '</lastmod>'), path + ': sitemap date');
   assert.ok(config.rewrites.some(rule => rule.source === path && rule.destination === path + '/index.html'), `${path}: exact rewrite`);
   const schema = JSON.parse(html.match(/<script id="route-structured-data" type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
   const org = schema.find(item => item['@type'] === 'Organization');
@@ -24,7 +27,7 @@ for (const path of routes) {
     const structured = schema.find(item => item['@type'] === 'Article');
     assert.equal(structured.headline, article.title);
     assert.equal(structured.author.name, 'Freejoy Chimbizi');
-    assert.equal(structured.datePublished, '2026-11-12');
+    assert.equal(structured.datePublished, article.publishedAt ?? '2026-11-12');
     assert.equal(structured.publisher['@id'], org['@id']);
     assert.ok(html.includes('property="og:type" content="article"'));
     for (const item of [...article.sources, ...article.evidence]) assert.ok(html.includes(item.url.replaceAll('&','&amp;')), `${path}: ${item.url}`);

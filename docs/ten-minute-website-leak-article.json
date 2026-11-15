@@ -1,0 +1,132 @@
+{
+  "slug": "10-minute-website-leak-check",
+  "path": "/research/10-minute-website-leak-check",
+  "title": "The 10-minute website leak check: are enquiries slipping through?",
+  "description": "Free 10-minute checklist for UK small businesses: test contact forms, booking links, mobile buttons and checkout hand-offs before customers find the faults.",
+  "category": "Website enquiries & conversion",
+  "byline": "Freejoy Chimbizi, Founder, Lion Tech Innovations Ltd",
+  "publishedAt": "2026-11-15",
+  "reviewedAt": "2026-11-15",
+  "readingMinutes": 5,
+  "intro": "Your business website might look perfectly fine while its most important customer actions are failing. A contact form can say 'Sent' without delivering the email. A booking button can lead nowhere. A checkout can stop before an order is completed. I created this free ten-minute check to help business owners spot those problems early. You do not need to be a developer, and you do not need to share customer data.",
+  "publicationNote": "This is a ten-minute first-pass check, not a full security, accessibility or payment audit. The examples describe possible faults, not verified losses at any particular business. Use authorised test data and avoid placing real orders or changing live systems while following the guide.",
+  "downloadHref": "/downloads/10-minute-website-leak-check.pdf",
+  "downloadLabel": "Download the free 10-minute checklist (PDF)",
+  "sections": [
+    {
+      "heading": "00:00–01:00 | Start with the customer journey",
+      "paragraphs": [
+        "Open your website in a private browsing window on a phone. Ask one question: if I were a new customer, could I contact, book or buy from this business without getting stuck?",
+        "Write down the three actions that matter most to your business: for example, send an enquiry, book a slot and complete an online purchase. This is the route you will test. No shopping basket? Replace the checkout test with your most important quote, phone or WhatsApp link."
+      ],
+      "bullets": [
+        "Use a private window so cached logins do not hide problems.",
+        "Keep a note of the page address and the time you tested.",
+        "Use invented details in any test enquiry."
+      ]
+    },
+    {
+      "heading": "01:00–03:00 | Does your contact form actually deliver?",
+      "paragraphs": [
+        "Fill in your own contact form with a clearly labelled test message, such as 'TEST – Website check – no reply required'. Submit it and verify the message reaches the inbox your team monitors. Do not stop when the screen says 'Message sent'.",
+        "If nothing arrives, check the spam folder, any CRM or lead inbox, the configured recipient address and delivery logs. A site owner or developer can also review SPF and DKIM email authentication if the sending service uses your business domain. Google's sender guidance explains why authentication and correct configuration matter. [1]"
+      ],
+      "bullets": [
+        "PASS: The test appears in the expected inbox or lead queue.",
+        "INVESTIGATE: The form says sent but nothing arrives, or delivery is delayed.",
+        "NOT APPLICABLE: Your site has no enquiry form; test its primary contact method instead."
+      ]
+    },
+    {
+      "heading": "03:00–05:00 | Try the mobile buttons and links",
+      "paragraphs": [
+        "Switch your phone from Wi-Fi to mobile data, load the homepage, and tap the same buttons your customers use: 'Get a quote', 'Call', 'Book now', 'Contact us' or 'WhatsApp'. Check that each one opens the right destination.",
+        "A button that only looks clickable is not enough. A working link should load an appropriate page, phone dialler or messaging conversation with the correct recipient. Check the next step too: can you actually proceed?"
+      ],
+      "bullets": [
+        "PASS: The main action opens the correct destination on mobile.",
+        "INVESTIGATE: You find a 404 error, the wrong number, an outdated page or a form that cannot be used on a phone.",
+        "Capture the broken link or a screenshot; it will help whoever fixes it."
+      ]
+    },
+    {
+      "heading": "05:00–07:00 | Test booking from a customer's view",
+      "paragraphs": [
+        "Open the booking link from your website or social profile. Confirm the service and available times are visible and the booking journey can reach a confirmation stage.",
+        "Avoid reserving a real slot just to complete the test unless you control the diary and can cancel the booking immediately. If you operate a separate booking test environment, use it. Check that the customer would receive the correct confirmation and that the booking appears in the right calendar."
+      ],
+      "bullets": [
+        "PASS: Customers can reach valid availability and the intended confirmation flow.",
+        "INVESTIGATE: The link is broken, the calendar is unavailable, or the confirmation goes to the wrong system.",
+        "No online bookings? Use this time to test your most important callback or quotation request route."
+      ]
+    },
+    {
+      "heading": "07:00–08:30 | Check the checkout hand-off safely",
+      "paragraphs": [
+        "If you sell online, add a normal product to the basket and follow the checkout steps until payment. Verify that prices, totals, delivery charges and the route to payment make sense. Stop before making a real charge.",
+        "For a full payment-success test, ask your developer or payment provider to use a dedicated test environment and test cards. Stripe's documentation explains how to simulate payments safely rather than using genuine card details in test mode. [2]",
+        "If a buyer can pay but the order is not recorded or fulfilled, that is a separate problem. Our payment and fulfilment guide covers more comprehensive checks. [3]"
+      ],
+      "bullets": [
+        "PASS: The testable basket and checkout stages behave as expected.",
+        "INVESTIGATE: Totals change unexpectedly, checkout fails, or the payment link is missing.",
+        "No online payments? Test the quote, enquiry or WhatsApp hand-off your business actually uses."
+      ]
+    },
+    {
+      "heading": "08:30–09:30 | Record the result, not a guess",
+      "paragraphs": [
+        "Mark each route as PASS, INVESTIGATE or NOT APPLICABLE. Note the exact page, device, what you expected to happen and what actually happened. Record a timestamp or screenshot if you need to pass the issue to a developer.",
+        "A ten-minute screen can reveal a problem; it cannot tell you how much revenue was lost. Avoid putting an invented financial value against a broken form or link."
+      ],
+      "bullets": [
+        "Contact form: PASS / INVESTIGATE / NOT APPLICABLE",
+        "Main mobile button: PASS / INVESTIGATE / NOT APPLICABLE",
+        "Booking or quote request: PASS / INVESTIGATE / NOT APPLICABLE",
+        "Checkout or payment hand-off: PASS / INVESTIGATE / NOT APPLICABLE"
+      ]
+    },
+    {
+      "heading": "09:30–10:00 | Decide what needs fixing first",
+      "paragraphs": [
+        "Put any broken customer-facing action at the top of your fix list. If the booking page or contact form is not working, customers may have no reliable way to reach you. Assign an owner, agree what 'fixed' means, and retest the exact same journey after the change.",
+        "If everything passes, make this a short recurring check after website updates and when a campaign or advert starts sending traffic to the page. A passing ten-minute screen is useful reassurance, not a guarantee that every system is working."
+      ],
+      "bullets": [
+        "Priority 1: A route is completely broken or enquiry delivery is unverified.",
+        "Priority 2: A working route sends customers to the wrong place or creates confusion.",
+        "Priority 3: Friction that does not stop a customer, but should be improved."
+      ]
+    },
+    {
+      "heading": "If you find a leak, here is our practical next step",
+      "paragraphs": [
+        "At Lion Tech Innovations Ltd, we help UK small businesses investigate broken contact forms, booking links, checkout and payment hand-offs, and website problems. Our Dev Fix Desk focuses on identifying the fault, agreeing the repair and testing the corrected journey.",
+        "Download the free worksheet, run it on your own website and keep a record of what you find. If a specific problem needs a developer, use the Dev Fix Desk link below. No pressure and no exaggerated loss estimates."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Google Gmail: email sender guidelines and authentication",
+      "url": "https://support.google.com/mail/answer/81126?hl=en-GB"
+    },
+    {
+      "label": "Stripe: testing payments and payment methods",
+      "url": "https://docs.stripe.com/testing"
+    },
+    {
+      "label": "LionTech: eight payment-to-fulfilment checks",
+      "url": "https://liontechinnovations.co.uk/research/payment-fulfilment-eight-test-checklist"
+    }
+  ],
+  "evidence": [
+    {
+      "label": "Download the free 10-minute website leak check (PDF)",
+      "url": "/downloads/10-minute-website-leak-check.pdf"
+    }
+  ],
+  "ctaLabel": "Need a website issue fixed? Request a Dev Fix",
+  "ctaHref": "/dev-fix"
+}
