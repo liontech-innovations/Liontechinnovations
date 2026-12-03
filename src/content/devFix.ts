@@ -1,5 +1,5 @@
 export const DEV_FIX_PAYMENT_LINKS = {
-  faultFindCall: 'https://buy.stripe.com/dRm14pajb1605ZEgfH5wI0h',
+  faultFindCall: 'https://buy.stripe.com/fZu00lgHzaGA73I2oR5wI0m',
   singleFix48h: 'https://buy.stripe.com/5kQeVf4YR2a4afUbZr5wI0i',
   revenueFlow72h: 'https://buy.stripe.com/9B64gBdvn3e89bQ8Nf5wI0j',
   appRescue7Day: 'https://buy.stripe.com/fZu5kF9f73e873I5B35wI0k',
@@ -9,11 +9,11 @@ export const devFixDescription = 'Fast fixed-scope repairs for broken websites, 
 
 export const devFixPackages = [
   {
-    name: 'Fault-Find Call', price: '£150', amount: 150,
-    turnaround: '45-minute diagnosis',
-    bestFor: 'Unclear problems or deciding what needs fixing first.',
-    includes: ['45-minute technical review', 'Issue diagnosis', 'Recommended fix path', 'Written action plan'],
-    cta: 'Book Fault-Find Call', href: DEV_FIX_PAYMENT_LINKS.faultFindCall,
+    name: '45-Minute Technical Diagnostic', price: '£100', amount: 100,
+    turnaround: '45-minute diagnostic session',
+    bestFor: 'Get expert help with a broken website, app or business workflow before Christmas.',
+    includes: ['45-minute technical investigation', 'Root-cause assessment', 'Minor repair where feasible within the session', 'Written action plan for more complex issues', 'No ongoing commitment'],
+    cta: 'Book your £100 Christmas Fix', href: DEV_FIX_PAYMENT_LINKS.faultFindCall,
   },
   {
     name: '48h Single Fix', price: '£750', amount: 750,
@@ -58,7 +58,7 @@ export const devFixSteps = [
 export const devFixBoundaries = ['No large vague builds', 'No equity-only work', 'No unpaid discovery', 'No trading bots or investment products', 'No months-long SaaS builds', 'No projects without code, hosting, or admin access', 'No work starting before payment', 'No “pay after it works” arrangements'] as const;
 export const devFixPrinciples = ['Clear diagnosis before repair', 'Fixed-scope delivery', 'Practical handover notes', 'Mobile and desktop checks where relevant', 'Fast communication', 'No bloated agency process'] as const;
 export const devFixUrgencies = ['48h', '72h', '7 days', 'Not urgent'] as const;
-export const devFixPackageInterests = ['Fault-Find Call £150', '48h Single Fix £750', '72h Revenue Flow Repair £1,500', '7-Day App Rescue Sprint £2,500', 'Not sure'] as const;
+export const devFixPackageInterests = ['Christmas Special — 45-Minute Diagnostic £100', '48h Single Fix £750', '72h Revenue Flow Repair £1,500', '7-Day App Rescue Sprint £2,500', 'Not sure'] as const;
 export const devFixRequestLimits = {
   requestType: 7, name: 100, email: 180, phone: 40, company: 160, websiteUrl: 500,
   description: 4000, expectedOutcome: 4000, tools: 1000, urgency: 20, packageInterest: 80,

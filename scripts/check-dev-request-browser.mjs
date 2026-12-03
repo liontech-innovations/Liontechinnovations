@@ -90,7 +90,7 @@ try {
   await page.waitForURL('**/dev-fix');
   await page.getByRole('form', { name: 'Dev Fix request' }).waitFor();
   const paymentLinks = [
-    'https://buy.stripe.com/dRm14pajb1605ZEgfH5wI0h', 'https://buy.stripe.com/5kQeVf4YR2a4afUbZr5wI0i',
+    'https://buy.stripe.com/fZu00lgHzaGA73I2oR5wI0m', 'https://buy.stripe.com/5kQeVf4YR2a4afUbZr5wI0i',
     'https://buy.stripe.com/9B64gBdvn3e89bQ8Nf5wI0j', 'https://buy.stripe.com/fZu5kF9f73e873I5B35wI0k',
   ];
   for (const width of [375, 390, 768, 1280]) {
@@ -104,7 +104,11 @@ try {
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://liontechinnovations.co.uk/dev-fix');
   assert.equal(await page.locator('meta[property="og:title"]').getAttribute('content'), 'LionTech Dev Fix Desk');
   assert.equal(await page.locator('#packages article').count(), 4);
-  assert.deepEqual(await page.locator('#packages .lt-dev-fix-price').allTextContents(), ['£150', '£750', '£1,500', '£2,500']);
+  assert.deepEqual(await page.locator('#packages .lt-dev-fix-price').allTextContents(), ['£100', '£750', '£1,500', '£2,500']);
+  assert.equal(await page.locator('#packages .lt-dev-fix-christmas').count(), 1);
+  assert.equal(await page.locator('#packages .lt-dev-fix-christmas del').textContent(), '£150');
+  assert.ok(await page.getByRole('combobox', { name: 'Package interest' }).locator('option').filter({ hasText: 'Christmas Special — 45-Minute Diagnostic £100' }).count());
+  assert.equal(await page.locator('.lt-route-hero').getByRole('link', { name: 'Book Christmas Diagnostic — £100' }).getAttribute('href'), paymentLinks[0]);
   const payButtons = page.locator('#packages .lt-button');
   for (let i = 0; i < 4; i++) {
     assert.equal(await payButtons.nth(i).getAttribute('href'), paymentLinks[i]);
@@ -149,6 +153,8 @@ try {
   await page.setViewportSize({ width: 375, height: 812 });
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false);
   assert.equal(await page.locator('#packages article').count(), 4);
+  assert.deepEqual(await page.locator('#packages .lt-dev-fix-price').allTextContents(), ['£100', '£750', '£1,500', '£2,500']);
+  assert.equal(await page.locator('#packages .lt-dev-fix-christmas a').getAttribute('href'), paymentLinks[0]);
   await page.locator('.lt-hero-actions').getByRole('link', { name: 'View Packages' }).click();
   await page.waitForURL('**/#packages');
   await page.waitForFunction(() => Math.abs(document.querySelector('#packages').getBoundingClientRect().top) < 130);
