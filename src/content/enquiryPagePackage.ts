@@ -1,0 +1,35 @@
+export const enquiryPagePackage = {
+  name: 'Enquiry Page + AI Visibility Check',
+  path: '/enquiry-page-package',
+  price: '£500',
+  amount: 500,
+  paymentUrl: 'https://buy.stripe.com/3cI14p8b3g0UbjYfbD5wI0n',
+  contactUrl: 'mailto:admin@liontechinnovations.co.uk?subject=Enquiry%20Page%20%2B%20AI%20Visibility%20Check',
+  summary: 'One branded enquiry page and a focused check of how two agreed AI systems describe your business.',
+  priceNote: 'Total one-off price for one business, paid upfront after we agree the written scope.',
+  pageInclusions: [
+    'One branded campaign page that adapts to mobile and desktop.',
+    'A text-only enquiry form routed to one nominated inbox.',
+    'One consolidated round of revisions within the agreed scope.',
+    'Deployment to one agreed compatible hosting destination.',
+    'Editable source files and practical handover notes.',
+  ],
+  checkInclusions: [
+    'Five agreed buyer questions, asked once in each of two AI systems named in your scope: 10 recorded outputs.',
+    'A review of business facts and the sources surfaced in those outputs.',
+    'Up to two sampled competitors included in the review.',
+    'A concise evidence note with up to five practical recommendations.',
+  ],
+  cardInclusions: [
+    'One responsive page, branded for your business',
+    'Text-only enquiries routed to one nominated inbox',
+    'One revision, agreed deployment and source handover',
+    'Five buyer questions across two agreed AI systems',
+  ],
+  beforePayment: [
+    { title: 'Confirm the page and business', detail: 'We agree the business, service, campaign goal, page content and enquiry fields in writing.' },
+    { title: 'Confirm content and access', detail: 'We agree who supplies approved copy, logo and images, the nominated inbox, and any hosting or domain access needed.' },
+    { title: 'Agree the AI sample', detail: 'We name the two AI systems, five buyer questions and any sampled competitors before the check.' },
+    { title: 'Agree the launch arrangements', detail: 'We confirm the delivery and launch dates, hosting arrangements, any third-party costs and commercial terms before you pay.' },
+  ],
+} as const;

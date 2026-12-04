@@ -1,0 +1,140 @@
+/* Scoped presentation for the fixed-scope enquiry page package. */
+.marketing-site .lt-enquiry-package-card {
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.marketing-site .lt-enquiry-package-card > header,
+.marketing-site .lt-enquiry-package-content {
+  min-inline-size: 0;
+}
+
+.marketing-site .lt-enquiry-package-card h2 {
+  max-inline-size: 28ch;
+  margin-block: 0.6rem 1rem;
+  color: var(--lt-heading-soft);
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.marketing-site .lt-enquiry-package-card p,
+.marketing-site .lt-enquiry-package-terms p,
+.marketing-site .lt-enquiry-package-steps p {
+  max-inline-size: 75ch;
+  color: var(--lt-body);
+  line-height: 1.65;
+}
+
+.marketing-site .lt-enquiry-package-price {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  margin-block: 0 1.5rem;
+}
+
+.marketing-site .lt-enquiry-package-price strong {
+  color: var(--lt-price);
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+}
+
+.lt-enquiry-package-list {
+  margin-block: 1rem 1.5rem;
+  padding-inline-start: 1.35rem;
+}
+
+.lt-enquiry-package-list li {
+  padding-inline-start: 0.2rem;
+  margin-block: 0.65rem;
+  color: var(--lt-body);
+  line-height: 1.6;
+}
+
+.lt-enquiry-package-list li::marker {
+  color: var(--lt-gold-light);
+}
+
+.lt-enquiry-package-deliverables {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  gap: 1.25rem;
+}
+
+.lt-enquiry-package-detail {
+  min-inline-size: 0;
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.lt-enquiry-package-steps {
+  max-inline-size: 76ch;
+  padding-inline-start: 1.5rem;
+}
+
+.lt-enquiry-package-steps li {
+  padding-inline-start: 0.4rem;
+  margin-block: 1.5rem;
+}
+
+.marketing-site .lt-enquiry-package-steps h3,
+.marketing-site .lt-enquiry-package-terms h3 {
+  margin-block: 1.5rem 0.5rem;
+  color: var(--lt-heading-soft);
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.lt-enquiry-package-terms {
+  max-inline-size: 80ch;
+}
+
+.lt-enquiry-package-payment {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  max-inline-size: 75ch;
+}
+
+.lt-enquiry-package-confirmation {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 0.75rem;
+}
+
+.lt-enquiry-package-confirmation input {
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  margin-block-start: 0.75rem;
+  accent-color: var(--lt-gold-light);
+}
+
+.lt-enquiry-package-confirmation label {
+  min-block-size: 3rem;
+  padding-block: 0.65rem;
+  color: var(--lt-heading-soft);
+  line-height: 1.6;
+}
+
+.lt-enquiry-package-card :where(a, button, input):focus-visible {
+  outline: 3px solid var(--lt-gold-light);
+  outline-offset: 4px;
+}
+
+.lt-enquiry-package-payment .lt-button {
+  min-block-size: 3rem;
+  white-space: normal;
+  text-align: center;
+}
+
+@media (width < 40rem) {
+  .lt-enquiry-package-card footer > .lt-button,
+  .lt-enquiry-package-payment,
+  .lt-enquiry-package-payment .lt-button {
+    inline-size: 100%;
+  }
+}

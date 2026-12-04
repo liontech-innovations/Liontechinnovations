@@ -15,6 +15,7 @@ import {
 } from '../components/sections/RestoredHomeSections';
 import { StackStrip } from '../components/sections/StackStrip';
 import { DevFixPackages } from '../components/sections/DevFixPackages';
+import { EnquiryPagePackageCard } from '../components/sections/EnquiryPagePackageCard';
 import { RouteLink } from '../components/ui/RouteLink';
 import { homepage } from '../content/homepage';
 import { routeSeo } from '../content/routeSeo';
@@ -91,6 +92,7 @@ export function HomePage() {
       <CredibilityMetrics />
       <BuyerBehaviour />
       <FiveGates />
+      <EnquiryPagePackageCard />
       <SnapshotOffer />
       <EvidenceFindings />
       <FixSprint />

@@ -14,6 +14,7 @@ import { company } from './company';
 import { companyBrainOffer, fixSprintOffer, monitoringOffer, snapshotOffer } from './offers';
 import { zimbabwe } from './zimbabwe';
 import { devFixDescription, devFixPackages } from './devFix';
+import { enquiryPagePackage } from './enquiryPagePackage';
 
 const withOrganization = (...schemas: Array<Record<string, unknown>>) => [organizationSchema, ...schemas];
 const devFixServiceSchema = {
@@ -44,6 +45,19 @@ export const routeSeo = {
     description: devFixDescription,
     path: '/dev-fix',
     schema: withOrganization(devFixServiceSchema, breadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Dev Fix Desk', path: '/dev-fix' }])),
+  },
+  '/enquiry-page-package': {
+    title: 'Enquiry Page + AI Visibility Check | £500 | LionTech',
+    description: 'One branded enquiry page, one nominated inbox and a focused AI visibility check for one business. £500 total, paid upfront after written scope confirmation.',
+    path: '/enquiry-page-package',
+    schema: withOrganization(
+      {
+        '@context': 'https://schema.org', '@type': 'Service', name: enquiryPagePackage.name,
+        description: enquiryPagePackage.summary, provider: { '@id': organizationSchema['@id'] }, areaServed: 'GB',
+        offers: { '@type': 'Offer', price: enquiryPagePackage.amount, priceCurrency: 'GBP', url: `${company.website}${enquiryPagePackage.path}` },
+      },
+      breadcrumbSchema([{ name: 'Home', path: '/' }, { name: enquiryPagePackage.name, path: enquiryPagePackage.path }]),
+    ),
   },
   '/ai-business-readiness': {
     title: 'AI Business Readiness Services | LionTech Innovations',

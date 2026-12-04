@@ -7,9 +7,9 @@ const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const publicDirectory = join(projectRoot, 'public');
 const aiDataDirectory = join(publicDirectory, 'ai-data');
 const reviewedAt = '2026-08-15';
-const routeLastModified = { '/zimbabwe': '2026-09-02', '/': '2026-10-05', '/dev-fix': '2026-10-05' };
+const routeLastModified = { '/zimbabwe': '2026-09-02', '/': '2026-12-04', '/dev-fix': '2026-10-05', '/enquiry-page-package': '2026-12-04' };
 const siteUrl = 'https://liontechinnovations.co.uk';
-let coreSitemapLastModified = '2026-10-05';
+let coreSitemapLastModified = '2026-12-04';
 
 const escapeXml = (value) => value
   .replaceAll('&', '&amp;')

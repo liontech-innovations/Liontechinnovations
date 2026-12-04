@@ -10,6 +10,7 @@ import { AIVisibilitySnapshotPage } from '../pages/AIVisibilitySnapshotPage';
 import { CompanyBrainPage } from '../pages/CompanyBrainPage';
 import { ContactPage } from '../pages/ContactPage';
 import { DevFixPage } from '../pages/DevFixPage';
+import { EnquiryPagePackagePage } from '../pages/EnquiryPagePackagePage';
 import { HomePage } from '../pages/HomePage';
 import { ZimbabwePage } from '../pages/ZimbabwePage';
 import { ZimbabweIndustryPage } from '../pages/ZimbabweIndustryPage';
@@ -33,6 +34,7 @@ const marketingRoutes = {
   '/research': ResearchPage,
   '/': HomePage,
   '/ai-visibility-snapshot': AIVisibilitySnapshotPage,
+  '/enquiry-page-package': EnquiryPagePackagePage,
   '/ai-business-readiness': AIBusinessReadinessPage,
   '/readiness-fix-sprint': ReadinessFixSprintPage,
   '/monitoring': MonitoringPage,

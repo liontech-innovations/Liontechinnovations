@@ -208,6 +208,7 @@ export const coreSitemapRoutes = [
   '/zimbabwe',
   '/',
   '/ai-visibility-snapshot',
+  '/enquiry-page-package',
   '/ai-business-readiness',
   '/readiness-fix-sprint',
   '/monitoring',

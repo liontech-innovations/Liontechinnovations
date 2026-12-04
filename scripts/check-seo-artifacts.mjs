@@ -27,16 +27,17 @@ const urls = [];
 for (const [index, filename] of sitemapFiles.entries()) {
   const xml = await readFile(join(publicDirectory, filename), 'utf8');
   const entries = [...xml.matchAll(/<url><loc>([^<]+)<\/loc><lastmod>([^<]+)<\/lastmod><\/url>/g)];
-  const expected = index === 0 ? 20 + tenderLastModified.size + researchLastModified.size : filename === 'sitemap-zimbabwe.xml' ? 26 : 20;
+  const expected = index === 0 ? 21 + tenderLastModified.size + researchLastModified.size : filename === 'sitemap-zimbabwe.xml' ? 26 : 20;
   if (entries.length !== expected) failures.push(`${filename}: expected ${expected} URLs, received ${entries.length}`);
   for (const [, url, lastmod] of entries) {
     if (!url.startsWith(`${siteUrl}/`) || /#|vercel\.app|localhost|127\.0\.0\.1/i.test(url)) failures.push(`${filename}: invalid public URL ${url}`);
-    const expectedLastmod = researchLastModified.get(url) ?? tenderLastModified.get(url) ?? ([siteUrl + '/', siteUrl + '/dev-fix'].includes(url) ? '2026-10-05' : url === `${siteUrl}/zimbabwe` || url.startsWith(`${siteUrl}/zimbabwe/`) ? '2026-09-02' : reviewedAt);
+    const expectedLastmod = researchLastModified.get(url) ?? tenderLastModified.get(url) ?? ([siteUrl + '/', siteUrl + '/enquiry-page-package'].includes(url) ? '2026-12-04' : url === `${siteUrl}/dev-fix` ? '2026-10-05' : url === `${siteUrl}/zimbabwe` || url.startsWith(`${siteUrl}/zimbabwe/`) ? '2026-09-02' : reviewedAt);
     if (lastmod !== expectedLastmod) failures.push(`${filename}: invalid lastmod ${lastmod}`);
     urls.push(url);
   }
 }
-const expectedCount = 146 + tenderLastModified.size + researchLastModified.size;
+if (!urls.includes(`${siteUrl}/enquiry-page-package`)) failures.push('Sitemap missing the enquiry page package');
+const expectedCount = 147 + tenderLastModified.size + researchLastModified.size;
 if (urls.length !== expectedCount || new Set(urls).size !== expectedCount) failures.push(`Sitemap inventory expected ${expectedCount} unique URLs, received ${urls.length}/${new Set(urls).size}`);
 const sitemapTenders = urls.filter(url => new URL(url).pathname.startsWith('/tenders'));
 if (sitemapTenders.length !== tenderLastModified.size || sitemapTenders.some(url => !tenderLastModified.has(url))) failures.push('Tender sitemap entries must exactly match the founder-authorised publication registry');

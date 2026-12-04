@@ -95,6 +95,10 @@
       "destination": "/ai-visibility-snapshot/index.html"
     },
     {
+      "source": "/enquiry-page-package",
+      "destination": "/enquiry-page-package/index.html"
+    },
+    {
       "source": "/readiness-fix-sprint",
       "destination": "/readiness-fix-sprint/index.html"
     },
