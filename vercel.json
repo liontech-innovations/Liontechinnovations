@@ -235,6 +235,106 @@
       "destination": "/preview/tiga/index.html"
     },
     {
+      "source": "/preview/frc-roofing",
+      "destination": "/preview/frc-roofing/index.html"
+    },
+    {
+      "source": "/preview/classic-paving",
+      "destination": "/preview/classic-paving/index.html"
+    },
+    {
+      "source": "/preview/jkl-scaffolding",
+      "destination": "/preview/jkl-scaffolding/index.html"
+    },
+    {
+      "source": "/preview/ljd-paving",
+      "destination": "/preview/ljd-paving/index.html"
+    },
+    {
+      "source": "/preview/manchester-property-builders",
+      "destination": "/preview/manchester-property-builders/index.html"
+    },
+    {
+      "source": "/preview/oak-stone-gardens",
+      "destination": "/preview/oak-stone-gardens/index.html"
+    },
+    {
+      "source": "/preview/parsons-joinery",
+      "destination": "/preview/parsons-joinery/index.html"
+    },
+    {
+      "source": "/preview/the-home-removals-company",
+      "destination": "/preview/the-home-removals-company/index.html"
+    },
+    {
+      "source": "/preview/tucker-joinery",
+      "destination": "/preview/tucker-joinery/index.html"
+    },
+    {
+      "source": "/preview/windows-doors-uk",
+      "destination": "/preview/windows-doors-uk/index.html"
+    },
+    {
+      "source": "/preview/websters-estate-agents",
+      "destination": "/preview/websters-estate-agents/index.html"
+    },
+    {
+      "source": "/preview/minors-brady",
+      "destination": "/preview/minors-brady/index.html"
+    },
+    {
+      "source": "/preview/holmewood-hall",
+      "destination": "/preview/holmewood-hall/index.html"
+    },
+    {
+      "source": "/preview/corporate-coach-group",
+      "destination": "/preview/corporate-coach-group/index.html"
+    },
+    {
+      "source": "/preview/accusolve-accountants",
+      "destination": "/preview/accusolve-accountants/index.html"
+    },
+    {
+      "source": "/preview/alexander-co",
+      "destination": "/preview/alexander-co/index.html"
+    },
+    {
+      "source": "/preview/bannister-preston-solicitors",
+      "destination": "/preview/bannister-preston-solicitors/index.html"
+    },
+    {
+      "source": "/preview/cowgills",
+      "destination": "/preview/cowgills/index.html"
+    },
+    {
+      "source": "/preview/smh-group",
+      "destination": "/preview/smh-group/index.html"
+    },
+    {
+      "source": "/preview/q-accountants",
+      "destination": "/preview/q-accountants/index.html"
+    },
+    {
+      "source": "/preview/knowles-warwick",
+      "destination": "/preview/knowles-warwick/index.html"
+    },
+    {
+      "source": "/preview/gordon-thompson",
+      "destination": "/preview/gordon-thompson/index.html"
+    },
+    {
+      "source": "/preview/complete-physio",
+      "destination": "/preview/complete-physio/index.html"
+    },
+    {
+      "source": "/preview/care-your-way",
+      "destination": "/preview/care-your-way/index.html"
+    },
+    {
+      "source": "/preview/hg-care",
+      "destination": "/preview/hg-care/index.html"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
