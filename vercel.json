@@ -187,6 +187,54 @@
       "destination": "/careops/free-check/thanks.html"
     },
     {
+      "source": "/preview/armoured-drives",
+      "destination": "/preview/armoured-drives/index.html"
+    },
+    {
+      "source": "/preview/allmighty-roofing",
+      "destination": "/preview/allmighty-roofing/index.html"
+    },
+    {
+      "source": "/preview/bristol-city-roofing",
+      "destination": "/preview/bristol-city-roofing/index.html"
+    },
+    {
+      "source": "/preview/total-cladding-roofing",
+      "destination": "/preview/total-cladding-roofing/index.html"
+    },
+    {
+      "source": "/preview/red-van-plumbers",
+      "destination": "/preview/red-van-plumbers/index.html"
+    },
+    {
+      "source": "/preview/dd-wilson",
+      "destination": "/preview/dd-wilson/index.html"
+    },
+    {
+      "source": "/preview/gmi-electrical",
+      "destination": "/preview/gmi-electrical/index.html"
+    },
+    {
+      "source": "/preview/homerewire",
+      "destination": "/preview/homerewire/index.html"
+    },
+    {
+      "source": "/preview/eternal-energy-systems",
+      "destination": "/preview/eternal-energy-systems/index.html"
+    },
+    {
+      "source": "/preview/smarter-energy-uk",
+      "destination": "/preview/smarter-energy-uk/index.html"
+    },
+    {
+      "source": "/preview/uk-it-services",
+      "destination": "/preview/uk-it-services/index.html"
+    },
+    {
+      "source": "/preview/tiga",
+      "destination": "/preview/tiga/index.html"
+    },
+    {
       "source": "/((?!api/).*)",
       "destination": "/index.html"
     }
